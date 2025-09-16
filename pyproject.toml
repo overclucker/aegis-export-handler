@@ -1,6 +1,6 @@
 [build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build_meta"
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "aegis-export-handler"
@@ -37,7 +37,7 @@ Repository = "https://github.com/overclucker/aegis-export-handler"
 Issues = "https://github.com/overclucker/aegis-export-handler/issues"
 
 [project.scripts]
-aegis-export-handler = "__main__:main"
+aegis-export-handler = "aegis_export_handler:main"
 
-[tool.hatch.build.targets.wheel]
-packages = ["."]
+[tool.setuptools]
+py-modules = ["aegis_export_handler"]

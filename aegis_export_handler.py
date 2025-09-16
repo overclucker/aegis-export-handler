@@ -4,6 +4,8 @@ import qrcode
 import base64
 import hashlib
 import argparse
+import os
+import sys
 
 def handle_export(input_file, output_txt, output_qrs):
     """
@@ -24,7 +26,6 @@ def handle_export(input_file, output_txt, output_qrs):
     otp_links = []
     
     # Create the output directory for QR codes
-    import os
     if not os.path.exists(output_qrs):
         os.makedirs(output_qrs)
 
@@ -126,6 +127,11 @@ def main():
                         default='aegis_export_qrcodes',
                         help='Output directory for QR code images '
                              '(default: aegis_export_qrcodes)')
+
+    # Check if no arguments provided and default file doesn't exist
+    if len(sys.argv) < 2 and not os.path.exists('aegis_export.txt'):
+        parser.print_help()
+        return
 
     args = parser.parse_args()
 

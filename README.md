@@ -11,19 +11,20 @@ This tool parses unencrypted Aegis JSON exports and converts them to:
 ## Installation
 
 ```bash
-pip install aegis-export-handler
+# From project root
+pip install --user .
 ```
 
 ## Usage
 
 ```bash
-# Use default files
+# Use default files (aegis_export.txt -> aegis_export_output.txt, aegis_export_qrcodes/)
 aegis-export-handler
 
-# Specify input file
+# Specify input file (my_aegis_export.json -> aegis_export_output.txt, aegis_export_qrcodes/)
 aegis-export-handler -i my_aegis_export.json
 
-# Customize all options
+# Customize all options (aegis_export.json -> my_links.txt, my_qrcodes/)
 aegis-export-handler -i aegis_export.json -o my_links.txt -d my_qrcodes/
 ```
 
