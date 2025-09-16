@@ -1,4 +1,4 @@
-# agtotp
+# aegis-export-handler
 
 Convert Aegis Authenticator exports to TOTP links and QR codes.
 
@@ -11,20 +11,20 @@ This tool parses unencrypted Aegis JSON exports and converts them to:
 ## Installation
 
 ```bash
-pip install agtotp
+pip install aegis-export-handler
 ```
 
 ## Usage
 
 ```bash
 # Use default files
-agtotp
+aegis-export-handler
 
 # Specify input file
-agtotp -i my_aegis_export.json
+aegis-export-handler -i my_aegis_export.json
 
 # Customize all options
-agtotp -i aegis_export.json -o my_links.txt -d my_qrcodes/
+aegis-export-handler -i aegis_export.json -o my_links.txt -d my_qrcodes/
 ```
 
 ### Options

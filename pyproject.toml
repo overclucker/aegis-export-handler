@@ -32,9 +32,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/overclucker/agtotp"
-Repository = "https://github.com/overclucker/agtotp"
-Issues = "https://github.com/overclucker/agtotp/issues"
+Homepage = "https://github.com/overclucker/aegis-export-handler"
+Repository = "https://github.com/overclucker/aegis-export-handler"
+Issues = "https://github.com/overclucker/aegis-export-handler/issues"
 
 [project.scripts]
 aegis-export-handler = "__main__:main"
