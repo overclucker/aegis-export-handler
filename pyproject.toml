@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build_meta"
+
+[project]
+name = "aegis-export-handler"
+version = "0.1.0"
+description = "Convert Aegis Authenticator exports to TOTP links and QR codes"
+authors = [
+    {name = "Robert Rose", email = "overclucker@gmail.com"},
+]
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+requires-python = ">=3.8"
+dependencies = [
+    "pyotp",
+    "qrcode[pil]",
+]
+keywords = ["totp", "aegis", "authenticator", "qr-code", "2fa"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/overclucker/agtotp"
+Repository = "https://github.com/overclucker/agtotp"
+Issues = "https://github.com/overclucker/agtotp/issues"
+
+[project.scripts]
+aegis-export-handler = "__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
